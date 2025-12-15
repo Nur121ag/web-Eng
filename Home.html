@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" type="x-icon" href="logos/logo3.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altitude | e-commerce website</title>
+    <link rel="stylesheet" href="home_style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="animations.css">
+</head>
+
+<body>
+    <!-- Header section include navbar and home image -->
+    <div class="header">
+        <div class="container">
+            <div class="navbar glass-nav" style="border-radius: 50px; padding: 10px 30px; margin-top: 20px;">
+                <div class="logo">
+                    <a href="Home.html"><img src="logos/logo3.png" width="125px"></a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="account.html">Account</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html"><img src="logos/cart.png" width="30px" height="30px"></a>
+            </div>
+            <div class="row">
+                <div class="col-1">
+                    <img src="products/model_img.png" class="hero-animate">
+                </div>
+                <div class="col-1" data-aos="fade-right" data-aos-duration="1000">
+                    <p><span class="text-gradient-gold">Fashion</span> isn't just about clothes; it's about expressing
+                        who you are, turning heads,
+                        and rising to new <span class="text-gradient-modern">Altitudes</span> of pride and
+                        respect.<br><i>Be bold, be timeless, be
+                            you.</i></p>
+                    <a href="product.html" class="btn btn-premium" style="text-decoration: none;">Explore Now&ensp;<i
+                            class="fa fa-long-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured catagory section -->
+    <div class="catagory">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-2" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="products/feature_img_1.jpg">
+                </div>
+                <div class="col-2" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="products/feature_img_2.jpg">
+                </div>
+                <div class="col-2" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="products/feature_img_3.jpg">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured product -->
+    <div class="small-container">
+        <h2 class="title">Fetured Products</h2>
+        <div class="row">
+            <div class="col-3 hover-lift" data-aos="fade-up" data-name="Gold Plated Watch" data-price="9599"
+                data-img="products/featured_prod1.webp" data-description="A stylish luxury gold plated watch.">
+                <img src="products/featured_prod1.webp">
+                <h4>Gold Plated Watch</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 9599</p>
+            </div>
+            <div class="col-3" data-name="Gold Plated Watch" data-price="9599" data-img="products/featured_prod2.webp"
+                data-description="A stylish luxury gold plated watch.">
+                <img src="products/featured_prod2.webp">
+                <h4>Premimum T-Shirts</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 500</p>
+            </div>
+            <div class="col-3" data-name="Gold Plated Watch" data-price="9599" data-img="products/featured_prod3.webp"
+                data-description="A stylish luxury gold plated watch.">
+                <img src="products/featured_prod3.webp">
+                <h4>Sports Shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 3500</p>
+            </div>
+            <div class="col-3" data-name="Gold Plated Watch" data-price="9599" data-img="products/featured_prod4.webp"
+                data-description="A stylish luxury gold plated watch.">
+                <img src="products/featured_prod4.webp">
+                <h4>Formal Deep Green Shirt</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 3000</p>
+            </div>
+        </div>
+
+        <!-- Latest product section -->
+        <h2 class="title">Latest Products</h2>
+
+        <div class="row">
+            <div class="col-3">
+                <img src="products/newly_prod1.webp">
+                <h4>Jogger</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 599</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod2.webp">
+                <h4>Premimum Leather Jacket</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 15000</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod3.webp">
+                <h4>Sports Watch</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 2500</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod4.webp">
+                <h4>Formal Black Pant</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 800</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-3">
+                <img src="products/newly_prod5.webp">
+                <h4>Wool Socks</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 99</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod6.webp">
+                <h4>Wool Mafler</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 450</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod7.webp">
+                <h4>Hoodie</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star-half-stroke"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 2850</p>
+            </div>
+            <div class="col-3">
+                <img src="products/newly_prod8.webp">
+                <h4>Casual Shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-regular fa-star"></i>
+                </div>
+                <p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 3000</p>
+            </div>
+        </div>
+
+    </div>
+    <!-- Exclusive offer section -->
+    <div class="exclusive_offer">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-1" data-aos="fade-right">
+                    <p>Stand out in style with our</p>
+                    <h1 class="royal_blue">Exclusive Royal Blue Suit</h1>
+                    <p>Redefine elegance, because exclusivity never looked this good!</p>
+                    <hr style="margin-bottom: 20px;">
+                    <small style="font-size: medium; color: #555;">Our exclusive Royal Blue suit has arrived! Tailored
+                        to perfection, it's a timeless addition to your wardrobe.</small><br>
+                    <a href="javascript:void(0)" class="btn btn-premium" id="exclusiveBuyBtn"
+                        style="text-decoration: none;" data-name="Exclusive Royal Blue Suit" data-price="22000"
+                        data-img="products/exclusive_product.png"
+                        data-description="Our exclusive Royal Blue suit has arrived! Tailored to perfection, it's a timeless addition to your wardrobe.">
+                        Buy Now <i class="fa fa-long-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="col-1">
+                    <div class="col-1_1">
+                        <img src="products/exclusive_product.png" class="offer_img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Pepole's testimonials -->
+    <div class="testimonials">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-2">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus odit facilis cupiditate quis
+                        quidem dicta voluptate labore! Laborum, vero laudantium.</p>
+                    <div class="rating">
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-regular fa-star"></i>
+                    </div>
+                    <img src="images/comment_img.jpg">
+                    <h3>Sean Parker</h3>
+                </div>
+                <div class="col-2">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus odit facilis cupiditate quis
+                        quidem dicta voluptate labore! Laborum, vero laudantium.</p>
+                    <div class="rating">
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-regular fa-star"></i>
+                    </div>
+                    <img src="images/comment_img1.jpg">
+                    <h3>Sean Parker</h3>
+                </div>
+                <div class="col-2">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus odit facilis cupiditate quis
+                        quidem dicta voluptate labore! Laborum, vero laudantium.</p>
+                    <div class="rating">
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-solid fa-star"></i>
+                        <i class="fa fa-regular fa-star"></i>
+                    </div>
+                    <img src="images/comment_img.jpg">
+                    <h3>Sean Parker</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sponser Brands -->
+    <div class="brands">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-4">
+                    <img src="logos/brand1.png">
+                </div>
+                <div class="col-4">
+                    <img src="logos/brand2.png">
+                </div>
+
+                <div class="col-4">
+                    <img src="logos/brand3.png">
+                </div>
+                <div class="col-4">
+                    <img src="logos/brand4.png">
+                </div>
+                <div class="col-4">
+                    <img src="logos/brand5.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer_col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and IOS mobile phone </p>
+                    <div class="app_logo">
+                        <img src="logos/google_play.png">
+                        <img src="logos/apple_logo.png">
+                    </div>
+                </div>
+                <div class="footer_col-2">
+                    <img src="logos/logo3.png">
+                    <p>Our Purpose Is Sustainibility Make Pleasure and Benefits of Sports Accessible to the Many</p>
+
+                </div>
+                <div class="footer_col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Cupons</li>
+                        <li>Blog Post</li>
+                        <li>Blog Post</li>
+                        <li>Join Affiliates</li>
+                    </ul>
+                </div>
+                <div class="footer_col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                        <li>YouTube</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright 2024 - Altitude | E-commerce</p>
+        </div>
+    </div>
+
+    <!-- PRODUCT POPUP -->
+    <div id="productPopup" class="popup">
+        <div class="popup-content">
+            <span id="popupClose">&times;</span>
+            <img id="popupImg">
+            <h2 id="popupName"></h2>
+            <p id="popupDescription"></p>
+            <h3 id="popupPrice"></h3>
+            <button id="popupAddToCart">Add to Cart</button>
+        </div>
+    </div>
+
+    <style>
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .popup-content {
+            width: 350px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            animation: fade 0.3s ease;
+            text-align: center;
+        }
+
+        #popupImg {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        #popupClose {
+            float: right;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        #popupAddToCart {
+            background: rgba(46, 32, 112, 0.93);
+            color: white;
+            border: 2px solid rgb(255, 44, 58);
+            padding: 10px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        #popupAddToCart:hover {
+            background: rgb(255, 44, 58);
+            transform: scale(1.05);
+        }
+
+        @keyframes fade {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+
+    <script src="products.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+
+        // Dynamic Animation Injection for Product Cards (Cleaner than editing all HTML manually)
+        document.querySelectorAll('.col-3').forEach((el, index) => {
+            el.classList.add('hover-lift');
+            el.setAttribute('data-aos', 'fade-up');
+            el.setAttribute('data-aos-delay', (index % 4) * 100); // Stagger by 100ms
+        });
+
+        // Testimonials
+        document.querySelectorAll('.testimonials .col-2').forEach((el, index) => {
+            el.setAttribute('data-aos', 'fade-up');
+            el.setAttribute('data-aos-delay', index * 200);
+        });
+
+        document.querySelectorAll('.brands .col-4').forEach((el, index) => {
+            el.setAttribute('data-aos', 'zoom-in');
+            el.setAttribute('data-aos-delay', index * 100);
+        });
+
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 120
+        });
+    </script>
+</body>
+
+</html>

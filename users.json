@@ -1,0 +1,23 @@
+[
+  {
+    "id": "USER_85206",
+    "password": "8FKVFOB5",
+    "name": "Shah Nur",
+    "email": "shahnurhussain55@gmail.com",
+    "createdAt": "2025-12-10T18:47:47.328Z"
+  },
+  {
+    "id": "USER_40412",
+    "password": "UHSECUPN",
+    "name": "hasnat",
+    "email": "hasnat12@gmail.com",
+    "createdAt": "2025-12-14T07:51:14.182Z"
+  },
+  {
+    "id": "USER_54386",
+    "password": "MAH84X7Q",
+    "name": "shishir",
+    "email": "shishir33@gmail.com",
+    "createdAt": "2025-12-14T08:01:36.331Z"
+  }
+]

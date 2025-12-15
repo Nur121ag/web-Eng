@@ -1,0 +1,28 @@
+{
+  "name": "altitudes-e-commerce-website-main",
+  "version": "1.0.0",
+  "description": "A modern, fully-functional e-commerce website for fashion products with dynamic cart management and product popups.",
+  "main": "account.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shahnur97/Altitudes-E-commerce-Website-main.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shahnur97/Altitudes-E-commerce-Website-main/issues"
+  },
+  "homepage": "https://github.com/Shahnur97/Altitudes-E-commerce-Website-main#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "nodemailer": "^7.0.11"
+  }
+}
